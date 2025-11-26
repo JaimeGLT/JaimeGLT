@@ -8,12 +8,14 @@
 <br>
 
 <div align="center">
-  <a href="https://TU-PORTAFOLIO-URL.com" target="_blank">
+  <a href="https://portafolio-jaime.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portafolio-Web-black?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
   </a>&nbsp;
-  <!-- <a href="https://www.linkedin.com/in/TU-LINKEDIN-REAL" target="_blank">
+  
+  <a href="https://www.linkedin.com/in/jaime-guzm%C3%A1n-dev/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>&nbsp; -->
+  </a>&nbsp;
+  
   <a href="mailto:jaimeguzmanlt@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
@@ -21,12 +23,12 @@
 
 <br>
 
-### 👨‍💻 Detrás del código
+### Detrás del código
 
-- 🔭 **En qué estoy:** Creando arquitecturas frontend modulares y escalables con React.
-- 🌱 **Mi reto actual:** Expandiendo mi arsenal en el Backend con **Java y Spring Boot** para tener una visión completa del sistema.
-- 💡 **Mi obsesión:** Que la aplicación cargue rápido y que el código sea fácil de mantener. Me especializo en evitar re-renders innecesarios.
-- 🤝 **Hablemos:** Si buscas un dev que entienda el producto y no solo escriba líneas de código, aquí estoy.
+- **En qué estoy:** Creando arquitecturas frontend modulares y escalables con React.
+- **Mi reto actual:** Expandiendo mi arsenal en el Backend con **Java y Spring Boot** para tener una visión completa del sistema.
+- **Mi obsesión:** Que la aplicación cargue rápido y que el código sea fácil de mantener. Me especializo en evitar re-renders innecesarios.
+- **Hablemos:** Si buscas un dev que entienda el producto y no solo escriba líneas de código, aquí estoy.
 
 ---
 
@@ -50,6 +52,3 @@
 <br>
 
 ---
-<p align="center">
-  <small>Menos reuniones, más código.</small>
-</p>
