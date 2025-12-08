@@ -39,16 +39,3 @@
 </div>
 
 ---
-
-### 📊 Lenguajes
-
-<div align="center">
-  <br>
-  <a href="https://github.com/JaimeGLT">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JaimeGLT&layout=compact&theme=dracula&hide_border=true" alt="Lenguajes más usados" />
-  </a>
-</div>
-
-<br>
-
----
